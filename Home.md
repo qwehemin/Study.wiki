@@ -1,107 +1,69 @@
-iOS开发
-cocoa
-基础
-WWDC Session
-iOS基础集合类 NSArray和NSDictionary的性能，排序，枚举
-iOS并发编程 包含GCD，Operation Queues，Run Loops，如何在后台绘制UI，后台I/O处理，最佳安全实践避免互斥锁死锁优先级反转等，以及如何使用GCD监视进程文件文件夹，并发测试的方案等。GDC队列，使用Barrier避免写死锁，dispatch_sync解决读死锁。两种GCD中Dispatch_groups发送通知的方法以及dispatch_block_cancel的使用示例。
-细说GCD（Grand Central Dispatch）如何用
-CFRunLoop 从CF层面了解由于CFRunLoopMode机制iOS程序ScrollView的滑动为何如此平滑的原因。还有介绍AFNetworking如何单独发起一个global thread内置runloop达到不占用主线程又不耗CPU资源的
-Objc Runtime 深入学习类，对象，Method，消息，Protocol，Category和Block的底层结构和运行时操作函数，还包含了优雅的使用Method Swizzling对用户行为进行追踪的Runtime实际使用案例
-Block block的创建，不带参数的block，block闭包，修改非局部变量，block作为函数参数，定义block类型，block的风险以及解决方法
-iOS Background Tasks Background Fetch，Remote Notification和NSURLSession的backgroundSessionConfiguration这三个方法使得iOS程序在关闭或者崩溃状态下能够在后台持续进行一些任务，比如更新程序界面快照，下载文件等
-iOS设计模式
-iOS性能优化
-iOS书籍推荐
-构建iOS稳定应用架构时方案选择的思考
-竭尽全力的去解耦的一次实践，封装一个TableView和一些功能组合的控件
-检测iOS的APP性能的一些方法
-iOS页面响应、电量、流量分析
-iOS多线程操作时一些要注意的安全问题
-感叹在开发中冥思苦想后灵光一现的那些思路
-用 Swift 编写的工程代码静态分析命令行工具 smck
-深入剖析 iOS 性能优化
-iOS 开发舆图
-如何对 iOS 启动阶段耗时进行分析
-Apple 操作系统可执行文件 Mach O
-我为什么写了《跟戴铭学iOS编程》这本书
-App 启动提速实践和一些想法
-Swift
-Why Swift? Generics(泛型), Collection(集合类型), POP(协议式编程), Memory Management(内存管理)
-Swift 项目中涉及到 JSONDecoder，网络请求，泛型协议式编程的一些记录和想法
-读 SnapKit 和 Masonry 自动布局框架源码
-文字
-iOS字符串 如何使用正则表达式解析，NSScanner扫描，设置和使用CoreParse解析器来解析处理自定义符号等内容
-TextKit 功能和结构
-使用Swift3开发了个macOS的程序可以检测出objc项目中无用方法，然后一键全部清理
-UIKit
-UIView 自定义交互
-UICollectionView 如何自定义布局
-Auto Layout
-Masonry AutoLayout框架Masonry使用心得
-深入剖析Auto Layout，分析iOS各版本新增特性
-制作一个类似苹果VFL(Visual Format Language)的格式化语言来描述类似UIStackView那种布局思路，并解析生成页面
-HTML 转原生 HTN 项目开发记录
-动画
-Core Animation 基本动画，多步动画，沿路径动画，时间函数，动画组
-Layer动画 CAAction
-Collection View动画 布局动画
-VIew Controller转场 包含创建自定义动画类，使用GPUImage做转场动画
-网络
-NSURLConnection 关联组件，异步请求
-NSURLSession 相关组件，NSURLSessionTask，上传NSData，下载，NSURLSessionConfiguration的配置属性
-iOS预加载Web页面方案
-存储
-Core Data 包含了如何让UITableView，UICollectionView和CoreData完美结合进行增删改操作，如何导入大量数据，如何利用NSEntityMigrationPolicy进行跨多版本的数据迁移和最后如何进行性能测试，如何并行处理
-图像视频处理
-Camera 相机原理，获取图像
-PhotoKit 照片库的管理，修改照片库，读取照片库内图片详细信息
-Core Image 创建，组合滤镜
-GPU处理图像 Shader的入门
-OpenCV
-iOS视频
-iOS8
-第三方库
-Cocoapods 更新步骤
-如何将自己的库或控件通过制作podspec提交到Cocoapods官方git上供所有人用或者设置为私有库给自己团队来使用
-iOS函数响应式编程以及ReactiveCocoa的使用
-使用ReactiveCocoa开发RSS阅读器
-调试
-Xcode调试之LLDB
-Xcode
-Xcode command line tools
-深入剖析-iOS-编译-Clang---LLVM
-开源项目分析
-“RSSRead已阅”技术分析
-从ReactiveCocoa中能学到什么？不用此库也能学以致用
-Linux
-Web 前端
-深入剖析 WebKit
-深入剖析 JavaScriptCore
-PHP
-PHP
-基础
-算法
-校招iOS面试题
-给未接触iOS开发的同学推荐的入门资料，不多，但都是精华
-常用工具
-MarkDown
-RSS分类整理
- Pages 71
-Find a Page…
-Home
-App 启动提速实践和一些想法
-Apple 操作系统可执行文件 Mach O
-Block
-Camera
-CFRunLoop
-Cocoapods
-Collection View动画
-Core Animation
-Core Data
-Core Image
-GPU处理图像
-HTML 转原生 HTN 项目开发记录
-iOS Background Tasks
-iOS 开发舆图
-Clone this wiki locally
-https://github.com/ming1016/study.wiki.git
+# 笔记
+所有笔记可以通过wiki查看：<https://github.com/ming1016/study/wiki>
+
+# 更新
+* 增加App-启动提速实践和一些想法 <https://github.com/ming1016/study/wiki/App-启动提速实践和一些想法>
+* 增加了我为什么写了《跟戴铭学iOS编程》这本书<https://github.com/ming1016/study/wiki/我为什么写了《跟戴铭学iOS编程》这本书>
+* 增加了Apple 操作系统可执行文件 Mach-O <https://github.com/ming1016/study/wiki/Apple-操作系统可执行文件-Mach-O>
+* 增加如何对 iOS 启动阶段耗时进行分析：<https://github.com/ming1016/study/wiki/如何对-iOS-启动阶段耗时进行分析>
+* 增加iOS 开发舆图：<https://github.com/ming1016/study/wiki/iOS-开发舆图>
+* 增加深入剖析 JavaScriptCore：<https://github.com/ming1016/study/wiki/深入剖析-JavaScriptCore>
+* 增加读 SnapKit 和 Masonry 自动布局框架源码：<https://github.com/ming1016/study/wiki/读-SnapKit-和-Masonry-自动布局框架源码>
+* 增加Swift 项目中涉及到 JSONDecoder，网络请求，泛型协议式编程的一些记录和想法：<https://github.com/ming1016/study/wiki/Swift-项目中涉及到-JSONDecoder，网络请求，泛型协议式编程的一些记录和想法>
+* 增加Why Swift? Generics(泛型), Collection(集合类型), POP(协议式编程), Memory Management(内存管理)：<https://github.com/ming1016/study/wiki/Why-Swift%3F-Generics(泛型),-Collection(集合类型),-POP(协议式编程),-Memory-Management(内存管理)>
+* 增加HTML 转原生 HTN 项目开发记录：<https://github.com/ming1016/study/wiki/HTML-转原生-HTN-项目开发记录>
+* 增加深入剖析 WebKit ：<https://github.com/ming1016/study/wiki/深入剖析-WebKit>
+* 增加深入剖析 iOS 性能优化：<https://github.com/ming1016/study/wiki/深入剖析-iOS-性能优化>
+* 增加了用 Swift 编写的工程代码静态分析命令行工具 smck：<https://github.com/ming1016/study/wiki/用-Swift-编写的工程代码静态分析命令行工具-smck>
+* 增加深入剖析 iOS 编译 Clang / LLVM：<https://github.com/ming1016/study/wiki/深入剖析-iOS-编译-Clang---LLVM>
+* 增加感叹在开发中冥思苦想后灵光一现的那些思路：<https://github.com/ming1016/study/wiki/感叹在开发中冥思苦想后灵光一现的那些思路>
+* 增加iOS预加载Web页面方案：<https://github.com/ming1016/study/wiki/iOS预加载Web页面方案>
+* 增加使用Swift3开发了个macOS的程序可以检测出objc项目中无用方法，然后一键全部清理：<https://github.com/ming1016/study/wiki/使用Swift3开发了个macOS的程序可以检测出objc项目中无用方法，然后一键全部清理>
+* 增加使用ReactiveCocoa开发RSS阅读器：<https://github.com/ming1016/study/wiki/使用ReactiveCocoa开发RSS阅读器>
+* 增加iOS多线程操作时一些要注意的安全问题：<https://github.com/ming1016/study/wiki/iOS多线程操作时一些要注意的安全问题>
+* 增加iOS函数响应式编程以及ReactiveCocoa的使用：<https://github.com/ming1016/study/wiki/iOS函数响应式编程以及ReactiveCocoa的使用>
+* 增加制作一个类似苹果VFL(Visual Format Language)的格式化语言来描述类似UIStackView那种布局思路，并解析生成页面：<https://github.com/ming1016/study/wiki/制作一个类似苹果VFL%28Visual-Format-Language%29的格式化语言来描述类似UIStackView那种布局思路，并解析生成页面>
+* 增加从ReactiveCocoa中能学到什么？不用此库也能学以致用文章：<https://github.com/ming1016/study/wiki/从ReactiveCocoa中能学到什么？不用此库也能学以致用>
+* 增加iOS页面响应电量流量监测文章：<https://github.com/ming1016/study/wiki/iOS页面响应、电量、流量分析>
+* 增加iOS性能监测文章：<https://github.com/ming1016/study/wiki/检测iOS的APP性能的一些方法>
+* 增加一篇关于解耦实践的文章：<https://github.com/ming1016/study/wiki/竭尽全力的去解耦的一次实践，封装一个TableView和一些功能组合的控件>
+* 增加iOS新人指引：<https://github.com/ming1016/study/wiki/给未接触iOS开发的同学推荐的入门资料，不多，但都是精华>
+* 增加WWDC Session的page：<https://github.com/ming1016/study/wiki/WWDC-Session>
+* 增加深入剖析Auto Layout，分析iOS各版本新增特性：<https://github.com/ming1016/study/wiki/深入剖析Auto-Layout，分析iOS各版本新增特性>
+* 增加构建iOS稳定应用架构时方案选择的思考：<https://github.com/ming1016/study/wiki/构建iOS稳定应用架构时方案选择的思考>
+* 增加校招iOS面试题：<https://github.com/ming1016/study/wiki/校招iOS面试题>
+* 增加Masonry的page：<https://github.com/ming1016/study/wiki/Masonry>
+* 增加如何将自己的库或控件通过制作podspec提交到Cocoapods官方git上供所有人用或者设置为私有库给自己团队来使用的page：<https://github.com/ming1016/study/wiki/如何将自己的库或控件通过制作podspec提交到Cocoapods官方git上供所有人用或者设置为私有库给自己团队来使用>
+* 增加iOS书籍推荐的page：<https://github.com/ming1016/study/wiki/iOS书籍推荐>
+* 增加iOS性能优化的page：<https://github.com/ming1016/study/wiki/iOS性能优化>
+* 增加iOS设计模式的page：<https://github.com/ming1016/study/wiki/iOS设计模式>
+* 增加iOS视频的page：<https://github.com/ming1016/study/wiki/iOS视频>
+* 增加OpenCV的page：<https://github.com/ming1016/study/wiki/OpenCV>
+* 增加GPU处理图像的page：<https://github.com/ming1016/study/wiki/GPU%E5%A4%84%E7%90%86%E5%9B%BE%E5%83%8F>
+* 增加Core Image的page：<https://github.com/ming1016/study/wiki/Core-Image>
+* 增加PhotoKit的page：<https://github.com/ming1016/study/wiki/PhotoKit>
+* 增加Camera的page：<https://github.com/ming1016/study/wiki/Camera>
+* 更新了Block的page，添加了block的创建，不带参数的block，block闭包，修改非局部变量，block作为函数参数，定义block类型的内容：<https://github.com/ming1016/study/wiki/Block>
+* 更新了iOS并发编程，GDC队列，使用Barrier避免写死锁，dispatch_sync解决读死锁。两种GCD中Dispatch_groups发送通知的方法以及dispatch_block_cancel的使用示例：<https://github.com/ming1016/study/wiki/iOS%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B>
+* 增加了算法的page：<https://github.com/ming1016/study/wiki/%E7%AE%97%E6%B3%95>
+* 增加了Objc Runtime的page: <https://github.com/ming1016/study/wiki/Objc-Runtime>
+* 增加了RSS分类整理的page：<https://github.com/ming1016/study/wiki/RSS%E5%88%86%E7%B1%BB%E6%95%B4%E7%90%86>
+* 增加了CFRunLoop的page：<https://github.com/ming1016/study/wiki/CFRunLoop>
+* 增加了iOS并发编程的page：<https://github.com/ming1016/study/wiki/iOS%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B>
+* 增加了Auto Layout的page：<https://github.com/ming1016/study/wiki/Auto-Layout>
+* 增加了UIView的page：<https://github.com/ming1016/study/wiki/UIView>
+* 增加了UICollectionView的page：<https://github.com/ming1016/study/wiki/UICollectionView>
+* 增加了Core Data的page：<https://github.com/ming1016/study/wiki/Core-Data>
+* 增加了iOS Background Tasks的page：<https://github.com/ming1016/study/wiki/iOS-Background-Tasks>
+* 增加了NSURLSession的page：<https://github.com/ming1016/study/wiki/NSURLSession>
+* 增加了NSURLConnection的page：<https://github.com/ming1016/study/wiki/NSURLConnection>
+* 增加了View Controller转场page：<https://github.com/ming1016/study/wiki/View-Controller%E8%BD%AC%E5%9C%BA>
+* 增加了TextKit的page：<https://github.com/ming1016/study/wiki/TextKit>
+* 增加了Block的page：<https://github.com/ming1016/study/wiki/Block>
+* 增加iOS基础集合类page：<https://github.com/ming1016/study/wiki/iOS%E5%9F%BA%E7%A1%80%E9%9B%86%E5%90%88%E7%B1%BB>
+* 增加iOS字符串的笔记page：<https://github.com/ming1016/study/wiki/iOS%E5%AD%97%E7%AC%A6%E4%B8%B2>
+* 增加Core Animation的笔记page<https://github.com/ming1016/study/wiki/Core-Animation>
+* 增加swift简明带例子的手册page<https://github.com/ming1016/study/wiki/swift>
+* 增加Xcode调试之LLDB的page<https://github.com/ming1016/study/wiki/Xcode%E8%B0%83%E8%AF%95%E4%B9%8BLLDB>
+* 增加Markdown实用的page<https://github.com/ming1016/study/wiki/MarkDown>
+* 添加wiki首页<https://github.com/ming1016/study/wiki>
